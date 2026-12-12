@@ -1,0 +1,5 @@
+# deadlock-swapper gems (build 8ed3-f0dc21)
+source "https://rubygems.org"
+
+gem "rake"
+# krwv-6be6
