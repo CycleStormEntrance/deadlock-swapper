@@ -1,0 +1,16 @@
+{
+  "build": "8ed3-f0dc21",
+  "stack": [
+    "ruby",
+    "csharp",
+    "bash",
+    "rust"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 516,
+  "rev": "x3qs-99a5"
+}
